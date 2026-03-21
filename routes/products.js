@@ -2,8 +2,6 @@ const express = require("express");
 
 const router = express.Router();
 
-// Sample products data
-
 const {
   getAllProducts,
   getAllProductsTesting,

@@ -1,10 +1,13 @@
-const getAllProducts = (req, res) => {
-  res.status(200).json({ success: true, data: "All products" });
+const Product = require("../model/Product");
+
+const getAllProducts = async (req, res) => {
+  const myData = await Product.find({})
+  res.status(200).json({ myData });
 };
 
-const getAllProductsTesting = (req, res) => {
-  res.status(200).json({ success: true, data: "All products (testing)" });
+const getAllProductsTesting = async (req, res) => {
+  const myData = await Product.find({})
+  res.status(200).json({ success: true, data: myData });
 };
-
-
+  
 module.exports = { getAllProducts, getAllProductsTesting };

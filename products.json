@@ -1,0 +1,61 @@
+[
+  { "name": "iphone10", "price": 1154, "featured": true, "company": "Apple" },
+  { "name": "iphone11", "price": 1254, "featured": true, "company": "Apple" },
+  { "name": "iphone12", "price": 1354, "featured": true, "company": "Apple" },
+  { "name": "iphone13", "price": 1454, "featured": true, "company": "Apple" },
+  { "name": "iphone14", "price": 1554, "featured": true, "company": "Apple" },
+
+  { "name": "galaxyS20", "price": 404, "company": "Samsung" },
+  { "name": "galaxyS21", "price": 504, "company": "Samsung" },
+  { "name": "galaxyS22", "price": 604, "company": "Samsung" },
+  { "name": "galaxyS23", "price": 704, "company": "Samsung" },
+  { "name": "galaxyS24", "price": 804, "company": "Samsung" },
+
+  { "name": "surface1", "price": 900, "company": "Microsoft" },
+  { "name": "surface2", "price": 1000, "company": "Microsoft" },
+  { "name": "surface3", "price": 1100, "company": "Microsoft" },
+  { "name": "surface4", "price": 1200, "company": "Microsoft" },
+  { "name": "surface5", "price": 1300, "company": "Microsoft" },
+
+  { "name": "lenovo1", "price": 500, "company": "Lenovo" },
+  { "name": "lenovo2", "price": 600, "company": "Lenovo" },
+  { "name": "lenovo3", "price": 700, "company": "Lenovo" },
+  { "name": "lenovo4", "price": 800, "company": "Lenovo" },
+  { "name": "lenovo5", "price": 900, "company": "Lenovo" },
+
+  { "name": "asus1", "price": 450, "company": "Asus" },
+  { "name": "asus2", "price": 550, "company": "Asus" },
+  { "name": "asus3", "price": 650, "company": "Asus" },
+  { "name": "asus4", "price": 750, "company": "Asus" },
+  { "name": "asus5", "price": 850, "company": "Asus" },
+
+  { "name": "iphone15", "price": 1654, "featured": true, "company": "Apple" },
+  { "name": "iphone16", "price": 1754, "featured": true, "company": "Apple" },
+  { "name": "iphone17", "price": 1854, "featured": true, "company": "Apple" },
+  { "name": "iphone18", "price": 1954, "featured": true, "company": "Apple" },
+  { "name": "iphone19", "price": 2054, "featured": true, "company": "Apple" },
+
+  { "name": "galaxyNote1", "price": 900, "company": "Samsung" },
+  { "name": "galaxyNote2", "price": 1000, "company": "Samsung" },
+  { "name": "galaxyNote3", "price": 1100, "company": "Samsung" },
+  { "name": "galaxyNote4", "price": 1200, "company": "Samsung" },
+  { "name": "galaxyNote5", "price": 1300, "company": "Samsung" },
+
+  { "name": "surfacePro6", "price": 1400, "company": "Microsoft" },
+  { "name": "surfacePro7", "price": 1500, "company": "Microsoft" },
+  { "name": "surfacePro8", "price": 1600, "company": "Microsoft" },
+  { "name": "surfacePro9", "price": 1700, "company": "Microsoft" },
+  { "name": "surfacePro10", "price": 1800, "company": "Microsoft" },
+
+  { "name": "lenovoYoga1", "price": 950, "company": "Lenovo" },
+  { "name": "lenovoYoga2", "price": 1050, "company": "Lenovo" },
+  { "name": "lenovoYoga3", "price": 1150, "company": "Lenovo" },
+  { "name": "lenovoYoga4", "price": 1250, "company": "Lenovo" },
+  { "name": "lenovoYoga5", "price": 1350, "company": "Lenovo" },
+
+  { "name": "asusROG1", "price": 1000, "company": "Asus" },
+  { "name": "asusROG2", "price": 1100, "company": "Asus" },
+  { "name": "asusROG3", "price": 1200, "company": "Asus" },
+  { "name": "asusROG4", "price": 1300, "company": "Asus" },
+  { "name": "asusROG5", "price": 1400, "company": "Asus" }
+]
